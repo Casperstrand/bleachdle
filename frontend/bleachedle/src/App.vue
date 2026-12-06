@@ -1,16 +1,8 @@
 <script setup lang="ts">
-import { useRouter } from 'vue-router';
-
-const router = useRouter();
 </script>
 
 <template>
-<div class="hello">
-  <span @click="router.push({path: '/character'})">Character</span>
-  <span>Quote</span>
-  <span>Zanpakutō</span>
-  <span>Avatar</span>
-</div>
+<router-view />
 </template>
 
 <style scoped>
